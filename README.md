@@ -161,11 +161,3 @@ The following required submission files are included:
 
 ---
 
-## Status
-
-All core requirements from the project documentation have been implemented and verified.
-
-The project is ready for submission.
-
----
-
